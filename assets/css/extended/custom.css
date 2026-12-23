@@ -1,0 +1,5 @@
+.first-entry.home-info {
+    /* overwrite */
+    min-height: auto;
+    margin: 0;
+}
