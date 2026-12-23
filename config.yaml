@@ -21,7 +21,7 @@ pagination:
 
 languages:
   en:
-    languageName: "English"
+    label: "English"
     weight: 1
     taxonomies:
       category: categories
@@ -46,7 +46,7 @@ params:
   env: production
   # author: Shamil Nabiyev
 
-  defaultTheme: auto
+  defaultTheme: light
   # disableThemeToggle: true
   ShowShareButtons: false
   ShowReadingTime: true
@@ -74,11 +74,11 @@ params:
         url: tags
 
   homeInfoParams:
-    Title: "Welcome to my Notepad"
+    # Title: "Welcome to my Notepad"
     Content: >
-      This is my personal Notepad. Here, I document the solutions and tools I find useful, and the lessons I learn along the way.
+      This is my personal Notepad for the solutions and tools I find useful and the lessons I learn along the way.
 
-      The Notepad covers a variety of topics, including Data Engineering, Machine Learning, Linux tools, Time Series Analysis, and Computer Vision tasks.
+      The Notepad covers a variety of topics, including Data Engineering, Machine Learning, Linux tools, Time Series Analysis and Computer Vision tasks.
   socialIcons:
     - name: github
       title: GitHub/shamilnabi
